@@ -1,0 +1,12 @@
+{
+  "name": "discord-loopvc-bot",
+  "version": "1.0.0",
+  "description": "管理者が切断するまでVCに居続けるボット",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4"
+  }
+}
